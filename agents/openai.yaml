@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pokemon Single Card With-BG From Sheet"
+  short_description: "Collect with-background single-card images from spreadsheet rows at rank 4+"
+  default_prompt: "Use $pokemon-card-single-with-bg-from-sheet to fetch with-bg single-card images from sheet rows (rank 4 and below) that include source URLs, then report the output folder and logs."
